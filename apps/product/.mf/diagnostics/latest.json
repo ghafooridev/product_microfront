@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/home/ghafooridev/.nvm/versions/node/v24.18.0/bin/node /home/ghafooridev/Downloads/azmoon/micro_product/node_modules/.pnpm/typescript@6.0.3/node_modules/typescript/bin/tsc --project /home/ghafooridev/Downloads/azmoon/micro_product/apps/product/node_modules/.federation/tsconfig.a1ce172862b24824963d75434cd5eefe.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "/home/ghafooridev/.nvm/versions/node/v24.18.0/bin/node /home/ghafooridev/Downloads/azmoon/micro_product/node_modules/.pnpm/typescript@6.0.3/node_modules/typescript/bin/tsc --project /home/ghafooridev/Downloads/azmoon/micro_product/apps/product/node_modules/.federation/tsconfig.a1ce172862b24824963d75434cd5eefe.json"
+    },
+    "timestamp": 1796107043964
+  }
+}
